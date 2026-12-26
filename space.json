@@ -1,0 +1,8 @@
+{
+  "description": "An AI interview coach that asks interview questions, lets users answer, and gives feedback and scores.",
+  "entry": "client/dist/index.html",
+  "name": "AI Interview Coach",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ai-interview-coach"
+}
