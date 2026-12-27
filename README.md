@@ -14,6 +14,13 @@ Built by [Santhosh S](https://github.com/Santhoshsrm) · [LinkedIn](https://www.
 - **Ask Coach chatbot** — explains tracks, scoring and concepts without writing your scored answers for you
 - Starts empty — your attempts are your own
 
+## Practice guide
+
+New here? Start with the [7-day Practice Guide](docs/PRACTICE_GUIDE.md) — a
+day-by-day plan across the five tracks, how the Clarity / Depth / Structure
+scoring works, the STAR template for HR and project questions, and a
+cheat-sheet of the topics each track covers.
+
 ## Tech stack
 
 TypeScript · React · Tailwind CSS · Bun runtime · Drizzle ORM (server/database)
