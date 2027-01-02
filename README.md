@@ -21,6 +21,14 @@ day-by-day plan across the five tracks, how the Clarity / Depth / Structure
 scoring works, the STAR template for HR and project questions, and a
 cheat-sheet of the topics each track covers.
 
+## Answer review checklist
+
+After each scored attempt, run the
+[Answer Review Checklist](docs/ANSWER_REVIEW_CHECKLIST.md) — a 5-minute
+review loop that turns the Clarity / Depth / Structure breakdown into one
+fix, per-track checks, honest-answer rules for metrics you can defend, and
+a weekly progress check.
+
 ## Tech stack
 
 TypeScript · React · Tailwind CSS · Bun runtime · Drizzle ORM (server/database)
